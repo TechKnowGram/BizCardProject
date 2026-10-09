@@ -5,8 +5,9 @@ __pycache__/
 .test-*/
 pytest-*/
 pytest-cache-files-*/
-.env
 *.db
 generated_cards/
 uploads/
 tmp/
+branch_structure.json
+node_modules
