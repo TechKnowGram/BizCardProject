@@ -6,7 +6,16 @@ __pycache__/
 pytest-*/
 pytest-cache-files-*/
 .env
+.env.*
+!.env.example
 *.db
 generated_cards/
 uploads/
 tmp/
+branch_structure.json
+node_modules
+*.tsbuildinfo
+venv-active.txt
+
+# Local PostgreSQL data
+.pgdata/
