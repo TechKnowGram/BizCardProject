@@ -11,3 +11,6 @@ uploads/
 tmp/
 branch_structure.json
 node_modules
+
+# Local PostgreSQL data
+.pgdata/
