@@ -15,6 +15,8 @@ from app.api.routes.employee_portal import router as employee_portal_router
 from app.api.routes.image_templates import router as image_templates_router
 
 
+import utils.transport
+import utils.session
 @asynccontextmanager
 async def lifespan(app: FastAPI):
     await run_in_threadpool(initialize_application)
