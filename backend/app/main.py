@@ -18,8 +18,6 @@ from app.api.routes.illustrator_templates import router as illustrator_templates
 from app.api.routes.image_templates import router as image_templates_router
 
 
-import utils.transport
-import utils.session
 @asynccontextmanager
 async def lifespan(app: FastAPI):
     await run_in_threadpool(initialize_application)

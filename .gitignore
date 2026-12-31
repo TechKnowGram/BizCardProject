@@ -12,7 +12,6 @@ pytest-cache-files-*/
 generated_cards/
 uploads/
 tmp/
-branch_structure.json
 node_modules
 *.tsbuildinfo
 venv-active.txt
@@ -31,4 +30,3 @@ scratch/
 
 
 # Local secrets: never commit
-config.bat
